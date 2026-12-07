@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="eJQzfZkI5cdHR-L3XfFN">
-    <mxGraphModel dx="2963" dy="2002" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3215" dy="2133" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1065,7 +1065,7 @@
         <mxCell id="u90evlcP-T-NCtnqiBV2-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;TIM省电闭环：RTL可以展开到修复点，MTK不能照搬&lt;/span&gt;" vertex="1">
           <mxGeometry height="30" width="420" x="340" y="4510" as="geometry" />
         </mxCell>
-        <mxCell id="P9W1uKOt4twRel0Qtk_G-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;I2C设备对象和设备树匹配&lt;/span&gt;" vertex="1">
+        <mxCell id="P9W1uKOt4twRel0Qtk_G-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;pca953x一次建树和两次总线匹配接力&lt;/span&gt;" vertex="1">
           <mxGeometry height="30" width="530" x="2203" y="1384" as="geometry" />
         </mxCell>
         <mxCell id="P9W1uKOt4twRel0Qtk_G-11" edge="1" parent="1" source="P9W1uKOt4twRel0Qtk_G-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="P9W1uKOt4twRel0Qtk_G-3" value="">
@@ -1412,7 +1412,7 @@
           <mxGeometry height="300" width="342" x="4089" y="4850" as="geometry" />
         </mxCell>
         <mxCell id="Zrjub5bRFXYGpPf2wbLl-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;系统引导启动图谱&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="530" x="2780" y="1380" as="geometry" />
+          <mxGeometry height="30" width="530" x="2200" y="2390" as="geometry" />
         </mxCell>
         <mxCell id="52Ch01kUjFEbIokvJpel-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;(2)相机ISP内部AINR降噪流程&lt;/span&gt;" vertex="1">
           <mxGeometry height="30" width="530" x="3154" y="4620" as="geometry" />
@@ -1826,6 +1826,9 @@
         </mxCell>
         <mxCell id="G34w_xbvEQpofj_dDCem-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font size=&quot;3&quot;&gt;同一组DDR帧内存&lt;/font&gt;" vertex="1">
           <mxGeometry height="80" width="180" x="3943.5" y="1598" as="geometry" />
+        </mxCell>
+        <mxCell id="PX-cpN_yc0Le7yOtaRgh-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;[Bootloader 传入 DTB]&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;│&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;▼&amp;nbsp; ① 启动早期建树（OF 扁平树 -&amp;gt; 内存 device_node 树）&lt;/div&gt;&lt;div&gt;/i2c@21140000&amp;nbsp; ──(父子关系)──▶&amp;nbsp; xl9555@20&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;│&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;│&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;▼&amp;nbsp; ② 第一棒：platform 总线&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;│（platform 枚举到控制器就故意停下了）&lt;/div&gt;&lt;div&gt;21140000.i2c (platform_device)&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; │&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;│&amp;nbsp; 匹配 rk3x-i2c&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; │&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;▼&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;│&lt;/div&gt;&lt;div&gt;rk3x_i2c_probe()&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;│&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;├─ 注册 i2c_adapter (i2c-5)&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; │&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;└─ 调用 I²C core 接管子节点 ─────┘&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;│&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;▼&amp;nbsp; ③ 第二棒：i2c 总线&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; 5-0020 (i2c_client)&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;│&amp;nbsp; 匹配 pca953x&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;▼&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; i2c_device_probe() ──▶ pca953x_probe() ──▶ 注册 16 路 GPIO (gpiochip)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="300" width="532" x="2860" y="1460" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
