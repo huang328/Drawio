@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="eJQzfZkI5cdHR-L3XfFN">
-    <mxGraphModel dx="3483" dy="2516" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3712" dy="3012" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1188,73 +1188,73 @@
           <mxGeometry height="630" width="680" x="2019" y="6870" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;mipi雷达数据路径&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="530" x="3593.5" y="-100" as="geometry" />
+          <mxGeometry height="30" width="530" x="3295" y="-220" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-10" edge="1" parent="1" source="lW58ntbsofe4bpGpLtgx-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="lW58ntbsofe4bpGpLtgx-9" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font size=&quot;3&quot;&gt;雷达内部采样+处理&lt;/font&gt;" vertex="1">
-          <mxGeometry height="80" width="180" x="3763.5" y="-26" as="geometry" />
+          <mxGeometry height="80" width="180" x="3470" y="-144" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-13" edge="1" parent="1" source="lW58ntbsofe4bpGpLtgx-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="lW58ntbsofe4bpGpLtgx-12" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font size=&quot;3&quot;&gt;雷达内部采样+处理&lt;/font&gt;" vertex="1">
-          <mxGeometry height="80" width="180" x="3763.5" y="139" as="geometry" />
+          <mxGeometry height="80" width="180" x="3470" y="21" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="按供应商格式组织数据" vertex="1">
-          <mxGeometry height="30" width="130" x="3788.5" y="84" as="geometry" />
+          <mxGeometry height="30" width="130" x="3495" y="-34" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-20" edge="1" parent="1" source="lW58ntbsofe4bpGpLtgx-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="lW58ntbsofe4bpGpLtgx-15" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font size=&quot;3&quot;&gt;雷达D-PHY TX&lt;/font&gt;" vertex="1">
-          <mxGeometry height="80" width="180" x="3763.5" y="304" as="geometry" />
+          <mxGeometry height="80" width="180" x="3470" y="186" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-21" edge="1" parent="1" source="lW58ntbsofe4bpGpLtgx-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="lW58ntbsofe4bpGpLtgx-16" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font size=&quot;3&quot;&gt;RK板端D-PHY RX&lt;/font&gt;" vertex="1">
-          <mxGeometry height="80" width="180" x="3763.5" y="474" as="geometry" />
+          <mxGeometry height="80" width="180" x="3470" y="356" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-29" edge="1" parent="1" source="lW58ntbsofe4bpGpLtgx-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="lW58ntbsofe4bpGpLtgx-28" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font size=&quot;3&quot;&gt;CSI-2 Host：接收、解析数据包、检查协议错误&lt;/font&gt;" vertex="1">
-          <mxGeometry height="80" width="180" x="3763.5" y="644" as="geometry" />
+          <mxGeometry height="80" width="180" x="3470" y="526" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-23" edge="1" parent="1" source="lW58ntbsofe4bpGpLtgx-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="lW58ntbsofe4bpGpLtgx-18" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font size=&quot;3&quot;&gt;VICAP采集硬件&lt;/font&gt;" vertex="1">
-          <mxGeometry height="80" width="180" x="3763.5" y="950" as="geometry" />
+          <mxGeometry height="80" width="180" x="3470" y="832" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-24" edge="1" parent="1" source="lW58ntbsofe4bpGpLtgx-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="lW58ntbsofe4bpGpLtgx-19" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font size=&quot;3&quot;&gt;VICAP内的DMA写通路&lt;/font&gt;" vertex="1">
-          <mxGeometry height="80" width="180" x="3763.5" y="1120" as="geometry" />
+          <mxGeometry height="80" width="180" x="3470" y="1002" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font size=&quot;3&quot;&gt;DDR中的采集buffer&lt;/font&gt;" vertex="1">
-          <mxGeometry height="80" width="180" x="3763.5" y="1300" as="geometry" />
+          <mxGeometry height="80" width="180" x="3470" y="1182" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FPC：CLK、D0D1" vertex="1">
-          <mxGeometry height="30" width="130" x="3774.5" y="414" as="geometry" />
+          <mxGeometry height="30" width="130" x="3481" y="296" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="选通道、格式处理、尺寸/裁剪、存储布局" vertex="1">
-          <mxGeometry height="30" width="237" x="3750" y="1086" as="geometry" />
+          <mxGeometry height="30" width="237" x="3456.5" y="968" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="DMA地址经过IOMMU映射(启用时)" vertex="1">
-          <mxGeometry height="30" width="237" x="3750" y="1250" as="geometry" />
+          <mxGeometry height="30" width="237" x="3456.5" y="1132" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-30" edge="1" parent="1" source="lW58ntbsofe4bpGpLtgx-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="lW58ntbsofe4bpGpLtgx-17" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="lW58ntbsofe4bpGpLtgx-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;span style=&quot;font-size: medium;&quot;&gt;RKCIF驱动配VICAP、DMA地址、stride&lt;br&gt;管理上游subdev,启动接收链路&lt;/span&gt;" vertex="1">
-          <mxGeometry height="80" width="180" x="3763.5" y="790" as="geometry" />
+          <mxGeometry height="80" width="180" x="3470" y="672" as="geometry" />
         </mxCell>
-        <mxCell id="LhNuREKmqUYwY5woirBo-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;应用层REQBUFS&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;--vb2通过RKCIF setup来确认容量&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;--内存分配器申请页并建立DMA映射&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;--应用QUERYBUF+MMAP&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;--QBUF把buffer交给驱动&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;--驱动把DMA地址写入VICAP寄存器&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;--硬件将数据写入buffer&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;--驱动vb2_buffer_done&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;--应用poll/DQBUF获取完成帧&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;--处理完再QBUF&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="300" width="342" x="3987" y="150" as="geometry" />
+        <mxCell id="LhNuREKmqUYwY5woirBo-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;[一、开机装配：把散落驱动拼成一条通路]&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;Bootloader 传入 DTB&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp;▼&amp;nbsp; OF 建树 + platform 总线枚举&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;各层独立 probe ──▶ vi4331_raw / Samsung PHY / D-PHY / CSI Host / CIF(+IOMMU)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp;│&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; (纵向靠 fw_devlink &amp;amp; hw_probe 先建好硬件，再绑逻辑)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp;▼&amp;nbsp; v4l2_async 根 notifier (rkcif) 向下递归缝合&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;完整 Media Graph：vi4331_raw ──▶ csi2_dcphy0 ──▶ mipi0_csi2 ──▶ /dev/videoX&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;[二、采集准备：定身份、定格式、建零拷贝共享页]&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;userspace: open(/dev/videoX) ──▶ 锁定源头(vi4331_raw) + 开 CIF 时钟&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp;▼&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;S_FMT ──▶ 向 vi4331_raw 取 1110×3841 RAW12 ──▶ 算定 stride=2224, size=8.54MB&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp;▼&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;REQBUFS + mmap + QBUF ──▶ 分物理页 ──┬─ IOMMU 映出 DMA IOVA (给硬件写)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;└─ mmap 映出进程 VA (给 CPU 读)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;[三、VIDIOC_STREAMON：先就绪下游 DMA，再开上游物理闸门]&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;vb2 把已 QBUF 的 buffer 交给 CIF ──▶ 沿 Media Graph 收集上游 subdev&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp;▼&amp;nbsp; 先配接收端 (rkcif_csi_stream_start)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;写入 DT=0x2c / SET_SIZE=1112 / VLW=2224 / FRM0-1 DMA 地址 ──▶ 开 CIF DMA &amp;amp; 中断&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp;▼&amp;nbsp; 再逐级开上游 (rkcif_pipeline_set_stream)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;CSI Host 开时钟/IRQ ──▶ D-PHY 配 Samsung PHY 寄存器 ──▶ vi4331_raw 记状态(不发命令)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;[四、硬件出流循环：物理线 → DDR → 用户态，每帧反复]&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;外部 VI4331 雷达 (UART3/自主出流) ──▶ J29 (2-lane 600MHz) ──▶ D-PHY ──▶ CSI ──▶ CIF&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp;│&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp;├─▶ FS 中断：ktime_get_ns() 记下帧开始时间戳 (fs_timestamp)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp;├─▶ DMA 边收边写：经 IOMMU 直接写入当前 DDR 物理页&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp;└─▶ FE 中断：1) 先把下一块 buffer 地址补进硬件槽&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; 2) 填好 timestamp/sequence，交 Tasklet ──▶ vb2_buffer_done(DONE)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; ▼&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;userspace DQBUF 拿到索引 ──▶ 直接读 mmap 内存 ──▶ QBUF 放回循环&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="698" width="723" x="3732" y="168" as="geometry" />
         </mxCell>
         <mxCell id="LhNuREKmqUYwY5woirBo-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="&lt;p&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;系统I2C从设备加载流程&lt;/font&gt;&lt;/p&gt;" vertex="1">
           <mxGeometry height="30" width="530" x="4507.5" y="-100" as="geometry" />
